@@ -1,4 +1,4 @@
-# Hi, I'm Sabreen! 👋
+# Hi, I'm M.Sabreen! 👋
 
 ### B.Tech Artificial Intelligence & Data Science Student
 Welcome to my GitHub profile! I'm a second-year undergraduate student pursuing Artificial Intelligence and Data Science, with a strong interest in software development, backend technologies, and problem-solving.
