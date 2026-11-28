@@ -1,31 +1,63 @@
-# I'm Sabreen
+# Hi, I'm Sabreen! 👋
 
-Second-Year B.Tech Student Artificial Intelligence and Data Science
+### B.Tech Artificial Intelligence & Data Science Student
+Welcome to my GitHub profile! I'm a second-year undergraduate student pursuing Artificial Intelligence and Data Science, with a strong interest in software development, backend technologies, and problem-solving.
 
- ## About Me
-- Currently pursuing B.Tech in AI & Data Science.
-- Interested in Software Development and Backend Development.
-- Learning programming and problem-solving.
-- Exploring new technologies and developing practical projects.
+I'm passionate about strengthening my programming fundamentals, exploring emerging technologies, and applying my knowledge through practical projects.
 
-## Technical Skills
-- C Programming
-- Java
-- Data Structures
+---
 
-## Currently Learning
-- Python
+## 👩‍💻 About Me
+
+- 🎓 B.Tech in Artificial Intelligence and Data Science
+- 💼 Student
+- 📫 Email: sabreenameenudeen@gmail.com
+  
+## 🛠️ Technical Skills
+
+**Programming Languages**
+
+![C](https://img.shields.io/badge/C-00599C?style=for-the-badge&logo=c&logoColor=white)
+
+![Java](https://img.shields.io/badge/Java-ED8B00?style=for-the-badge&logo=openjdk&logoColor=white)
+
+**Core Concepts**
+
+![OOP](https://img.shields.io/badge/Object--Oriented_Programming-6A5ACD?style=for-the-badge&logo=java&logoColor=white)
+
+![Data Structures](https://img.shields.io/badge/Data_Structures-228B22?style=for-the-badge)
+
+![Problem Solving](https://img.shields.io/badge/Problem_Solving-FF8C00?style=for-the-badge)
+
+**Development Tools**
+## 🔧 Tools & Technologies
+
+![Git](https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white)
+
+![GitHub](https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white)
+
+## 📚 Currently Learning
+
+- Python Programming
 - Data Structures and Algorithms
-- Database Management
+- Database Management Systems
+- Backend Development Fundamentals
 
-## Goals
-- Build real-world projects.
-- Improve coding and problem-solving skills.
-- Explore open-source contributions.
-- Prepare for software development internships.
+## 📊 GitHub Stats
 
-## Connect With Me
-- LinkedIn: https://www.linkedin.com/in/sabreen-ameenudeen-a18a1b373
-- GitHub: https://github.com/Sabreen2007-s
+![Sabreen's GitHub Stats](https://github-readme-stats.vercel.app/api?username=Sabreen2007-s&show_icons=true&theme=tokyonight&custom_title=Sabreen%27s%20GitHub%20Stats)
 
-**Learning, Building and Growing!**
+## 👯‍♀️ Looking to Collaborate On
+- Open-source projects
+- Hackathons
+- Innovative projects
+- AI projects
+
+## 🤝 Connect With Me
+
+- 💼 **LinkedIn:** [Sabreen Ameenudeen](https://www.linkedin.com/in/sabreen-ameenudeen-a18a1b373)
+- 🐙 **GitHub:** [Sabreen2007-s](https://github.com/Sabreen2007-s)
+
+---
+
+*✨ Thanks for stopping by!*
